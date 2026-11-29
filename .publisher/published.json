@@ -33,7 +33,8 @@
     "031-search-faster.json",
     "032-favorites-list.json",
     "033-parental-control.json",
-    "034-screen-size-quality.json"
+    "034-screen-size-quality.json",
+    "035-android-box-specs.json"
   ],
   "history": [
     {
@@ -205,6 +206,11 @@
       "file": "034-screen-size-quality.json",
       "slug": "screen-size-and-picture-quality",
       "publishedAt": "2026-11-28"
+    },
+    {
+      "file": "035-android-box-specs.json",
+      "slug": "android-box-specs-for-streaming",
+      "publishedAt": "2026-11-29"
     }
   ]
 }
