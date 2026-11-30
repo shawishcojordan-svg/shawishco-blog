@@ -35,7 +35,8 @@
     "033-parental-control.json",
     "034-screen-size-quality.json",
     "035-android-box-specs.json",
-    "036-tv-app-store.json"
+    "036-tv-app-store.json",
+    "037-older-smart-tv.json"
   ],
   "history": [
     {
@@ -217,6 +218,11 @@
       "file": "036-tv-app-store.json",
       "slug": "check-tv-app-store",
       "publishedAt": "2026-11-30"
+    },
+    {
+      "file": "037-older-smart-tv.json",
+      "slug": "streaming-on-older-smart-tv",
+      "publishedAt": "2026-12-01"
     }
   ]
 }
