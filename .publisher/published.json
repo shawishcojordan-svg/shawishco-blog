@@ -36,7 +36,8 @@
     "034-screen-size-quality.json",
     "035-android-box-specs.json",
     "036-tv-app-store.json",
-    "037-older-smart-tv.json"
+    "037-older-smart-tv.json",
+    "038-device-overheating.json"
   ],
   "history": [
     {
@@ -223,6 +224,11 @@
       "file": "037-older-smart-tv.json",
       "slug": "streaming-on-older-smart-tv",
       "publishedAt": "2026-12-01"
+    },
+    {
+      "file": "038-device-overheating.json",
+      "slug": "streaming-device-overheating",
+      "publishedAt": "2026-12-02"
     }
   ]
 }
