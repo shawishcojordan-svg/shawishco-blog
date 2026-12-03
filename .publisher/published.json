@@ -37,7 +37,8 @@
     "035-android-box-specs.json",
     "036-tv-app-store.json",
     "037-older-smart-tv.json",
-    "038-device-overheating.json"
+    "038-device-overheating.json",
+    "039-remote-control-tips.json"
   ],
   "history": [
     {
@@ -229,6 +230,11 @@
       "file": "038-device-overheating.json",
       "slug": "streaming-device-overheating",
       "publishedAt": "2026-12-02"
+    },
+    {
+      "file": "039-remote-control-tips.json",
+      "slug": "remote-control-for-streaming-apps",
+      "publishedAt": "2026-12-03"
     }
   ]
 }
