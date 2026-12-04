@@ -38,7 +38,8 @@
     "036-tv-app-store.json",
     "037-older-smart-tv.json",
     "038-device-overheating.json",
-    "039-remote-control-tips.json"
+    "039-remote-control-tips.json",
+    "040-ethernet-adapter.json"
   ],
   "history": [
     {
@@ -235,6 +236,11 @@
       "file": "039-remote-control-tips.json",
       "slug": "remote-control-for-streaming-apps",
       "publishedAt": "2026-12-03"
+    },
+    {
+      "file": "040-ethernet-adapter.json",
+      "slug": "ethernet-adapter-for-streaming-device",
+      "publishedAt": "2026-12-04"
     }
   ]
 }
