@@ -39,7 +39,8 @@
     "037-older-smart-tv.json",
     "038-device-overheating.json",
     "039-remote-control-tips.json",
-    "040-ethernet-adapter.json"
+    "040-ethernet-adapter.json",
+    "041-peak-hours.json"
   ],
   "history": [
     {
@@ -241,6 +242,11 @@
       "file": "040-ethernet-adapter.json",
       "slug": "ethernet-adapter-for-streaming-device",
       "publishedAt": "2026-12-04"
+    },
+    {
+      "file": "041-peak-hours.json",
+      "slug": "streaming-problems-at-peak-hours",
+      "publishedAt": "2026-12-05"
     }
   ]
 }
