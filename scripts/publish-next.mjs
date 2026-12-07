@@ -13,6 +13,10 @@ const escapeHtml = (value) => String(value)
 const jsonForHtml = (value) => JSON.stringify(value).replaceAll('<', '\\u003c');
 const absoluteLink = (value) => {
   const href = String(value);
+  const storefrontGuides = new Set(['/guides/choose-subscription/', '/guides/choose-subscription-duration/']);
+  const relative = href.replace(/^https:\/\/blog\.shawishco\.com(?=\/guides\/)/u, '');
+  const guidePath = relative.split(/[?#]/u, 1)[0];
+  if (storefrontGuides.has(guidePath)) return `https://shawishco.com${relative}`;
   if (href.startsWith('/guides/')) return `https://blog.shawishco.com${href}`;
   if (href.startsWith('/')) return `https://shawishco.com${href}`;
   return href;
