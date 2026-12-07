@@ -41,7 +41,8 @@
     "039-remote-control-tips.json",
     "040-ethernet-adapter.json",
     "041-peak-hours.json",
-    "042-packet-loss.json"
+    "042-packet-loss.json",
+    "043-download-vs-upload.json"
   ],
   "history": [
     {
@@ -253,6 +254,11 @@
       "file": "042-packet-loss.json",
       "slug": "packet-loss-vs-speed",
       "publishedAt": "2026-12-06"
+    },
+    {
+      "file": "043-download-vs-upload.json",
+      "slug": "download-upload-and-streaming",
+      "publishedAt": "2026-12-07"
     }
   ]
 }
