@@ -42,7 +42,8 @@
     "040-ethernet-adapter.json",
     "041-peak-hours.json",
     "042-packet-loss.json",
-    "043-download-vs-upload.json"
+    "043-download-vs-upload.json",
+    "044-trial-checklist.json"
   ],
   "history": [
     {
@@ -259,6 +260,11 @@
       "file": "043-download-vs-upload.json",
       "slug": "download-upload-and-streaming",
       "publishedAt": "2026-12-07"
+    },
+    {
+      "file": "044-trial-checklist.json",
+      "slug": "how-to-test-subscription-trial",
+      "publishedAt": "2026-12-08"
     }
   ]
 }
