@@ -43,7 +43,8 @@
     "041-peak-hours.json",
     "042-packet-loss.json",
     "043-download-vs-upload.json",
-    "044-trial-checklist.json"
+    "044-trial-checklist.json",
+    "045-support-screenshot.json"
   ],
   "history": [
     {
@@ -265,6 +266,11 @@
       "file": "044-trial-checklist.json",
       "slug": "how-to-test-subscription-trial",
       "publishedAt": "2026-12-08"
+    },
+    {
+      "file": "045-support-screenshot.json",
+      "slug": "screenshots-for-faster-support",
+      "publishedAt": "2026-12-10"
     }
   ]
 }
