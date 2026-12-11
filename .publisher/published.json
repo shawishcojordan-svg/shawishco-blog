@@ -44,7 +44,8 @@
     "042-packet-loss.json",
     "043-download-vs-upload.json",
     "044-trial-checklist.json",
-    "045-support-screenshot.json"
+    "045-support-screenshot.json",
+    "046-track-expiry-date.json"
   ],
   "history": [
     {
@@ -271,6 +272,11 @@
       "file": "045-support-screenshot.json",
       "slug": "screenshots-for-faster-support",
       "publishedAt": "2026-12-10"
+    },
+    {
+      "file": "046-track-expiry-date.json",
+      "slug": "how-to-track-subscription-expiry",
+      "publishedAt": "2026-12-11"
     }
   ]
 }
