@@ -46,7 +46,8 @@
     "044-trial-checklist.json",
     "045-support-screenshot.json",
     "046-track-expiry-date.json",
-    "047-renewal-timing.json"
+    "047-renewal-timing.json",
+    "048-short-vs-long-plan.json"
   ],
   "history": [
     {
@@ -283,6 +284,11 @@
       "file": "047-renewal-timing.json",
       "slug": "when-to-renew-streaming-subscription",
       "publishedAt": "2026-12-12"
+    },
+    {
+      "file": "048-short-vs-long-plan.json",
+      "slug": "compare-two-subscription-offers",
+      "publishedAt": "2026-12-13"
     }
   ]
 }
