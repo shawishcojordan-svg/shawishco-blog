@@ -45,7 +45,8 @@
     "043-download-vs-upload.json",
     "044-trial-checklist.json",
     "045-support-screenshot.json",
-    "046-track-expiry-date.json"
+    "046-track-expiry-date.json",
+    "047-renewal-timing.json"
   ],
   "history": [
     {
@@ -277,6 +278,11 @@
       "file": "046-track-expiry-date.json",
       "slug": "how-to-track-subscription-expiry",
       "publishedAt": "2026-12-11"
+    },
+    {
+      "file": "047-renewal-timing.json",
+      "slug": "when-to-renew-streaming-subscription",
+      "publishedAt": "2026-12-12"
     }
   ]
 }
