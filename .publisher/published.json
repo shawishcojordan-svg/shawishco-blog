@@ -47,7 +47,8 @@
     "045-support-screenshot.json",
     "046-track-expiry-date.json",
     "047-renewal-timing.json",
-    "048-short-vs-long-plan.json"
+    "048-short-vs-long-plan.json",
+    "049-avoid-duplicate-payment.json"
   ],
   "history": [
     {
@@ -289,6 +290,11 @@
       "file": "048-short-vs-long-plan.json",
       "slug": "compare-two-subscription-offers",
       "publishedAt": "2026-12-13"
+    },
+    {
+      "file": "049-avoid-duplicate-payment.json",
+      "slug": "avoid-renewing-wrong-subscription",
+      "publishedAt": "2026-12-14"
     }
   ]
 }
