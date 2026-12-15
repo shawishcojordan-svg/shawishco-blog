@@ -48,7 +48,8 @@
     "046-track-expiry-date.json",
     "047-renewal-timing.json",
     "048-short-vs-long-plan.json",
-    "049-avoid-duplicate-payment.json"
+    "049-avoid-duplicate-payment.json",
+    "050-activation-details.json"
   ],
   "history": [
     {
@@ -295,6 +296,11 @@
       "file": "049-avoid-duplicate-payment.json",
       "slug": "avoid-renewing-wrong-subscription",
       "publishedAt": "2026-12-14"
+    },
+    {
+      "file": "050-activation-details.json",
+      "slug": "what-activation-details-to-save",
+      "publishedAt": "2026-12-15"
     }
   ]
 }
