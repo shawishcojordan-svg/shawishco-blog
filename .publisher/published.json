@@ -49,7 +49,8 @@
     "047-renewal-timing.json",
     "048-short-vs-long-plan.json",
     "049-avoid-duplicate-payment.json",
-    "050-activation-details.json"
+    "050-activation-details.json",
+    "051-protect-login.json"
   ],
   "history": [
     {
@@ -301,6 +302,11 @@
       "file": "050-activation-details.json",
       "slug": "what-activation-details-to-save",
       "publishedAt": "2026-12-15"
+    },
+    {
+      "file": "051-protect-login.json",
+      "slug": "protect-streaming-login-details",
+      "publishedAt": "2026-12-16"
     }
   ]
 }
