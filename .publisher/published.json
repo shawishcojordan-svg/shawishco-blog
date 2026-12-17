@@ -50,7 +50,8 @@
     "048-short-vs-long-plan.json",
     "049-avoid-duplicate-payment.json",
     "050-activation-details.json",
-    "051-protect-login.json"
+    "051-protect-login.json",
+    "052-shared-wifi.json"
   ],
   "history": [
     {
@@ -307,6 +308,11 @@
       "file": "051-protect-login.json",
       "slug": "protect-streaming-login-details",
       "publishedAt": "2026-12-16"
+    },
+    {
+      "file": "052-shared-wifi.json",
+      "slug": "streaming-on-shared-wifi",
+      "publishedAt": "2026-12-17"
     }
   ]
 }
