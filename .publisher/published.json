@@ -51,7 +51,8 @@
     "049-avoid-duplicate-payment.json",
     "050-activation-details.json",
     "051-protect-login.json",
-    "052-shared-wifi.json"
+    "052-shared-wifi.json",
+    "053-change-network.json"
   ],
   "history": [
     {
@@ -313,6 +314,11 @@
       "file": "052-shared-wifi.json",
       "slug": "streaming-on-shared-wifi",
       "publishedAt": "2026-12-17"
+    },
+    {
+      "file": "053-change-network.json",
+      "slug": "what-to-check-after-changing-internet",
+      "publishedAt": "2026-12-18"
     }
   ]
 }
