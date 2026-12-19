@@ -52,7 +52,8 @@
     "050-activation-details.json",
     "051-protect-login.json",
     "052-shared-wifi.json",
-    "053-change-network.json"
+    "053-change-network.json",
+    "054-ten-minute-check.json"
   ],
   "history": [
     {
@@ -319,6 +320,11 @@
       "file": "053-change-network.json",
       "slug": "what-to-check-after-changing-internet",
       "publishedAt": "2026-12-18"
+    },
+    {
+      "file": "054-ten-minute-check.json",
+      "slug": "ten-minute-streaming-troubleshooting",
+      "publishedAt": "2026-12-19"
     }
   ]
 }
