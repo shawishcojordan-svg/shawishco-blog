@@ -54,7 +54,8 @@
     "052-shared-wifi.json",
     "053-change-network.json",
     "054-ten-minute-check.json",
-    "055-strong-8k-checklist.json"
+    "055-strong-8k-checklist.json",
+    "056-neo-4k-checklist.json"
   ],
   "history": [
     {
@@ -331,6 +332,11 @@
       "file": "055-strong-8k-checklist.json",
       "slug": "before-choosing-strong-8k",
       "publishedAt": "2026-12-20"
+    },
+    {
+      "file": "056-neo-4k-checklist.json",
+      "slug": "before-choosing-neo-4k",
+      "publishedAt": "2026-12-21"
     }
   ]
 }
