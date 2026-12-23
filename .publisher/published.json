@@ -56,7 +56,8 @@
     "054-ten-minute-check.json",
     "055-strong-8k-checklist.json",
     "056-neo-4k-checklist.json",
-    "057-tiger-ott-checklist.json"
+    "057-tiger-ott-checklist.json",
+    "058-max-tv-pro-checklist.json"
   ],
   "history": [
     {
@@ -343,6 +344,11 @@
       "file": "057-tiger-ott-checklist.json",
       "slug": "how-to-test-tiger-ott-platinum",
       "publishedAt": "2026-12-22"
+    },
+    {
+      "file": "058-max-tv-pro-checklist.json",
+      "slug": "before-choosing-max-tv-pro",
+      "publishedAt": "2026-12-23"
     }
   ]
 }
