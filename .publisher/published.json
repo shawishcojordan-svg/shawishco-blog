@@ -57,7 +57,8 @@
     "055-strong-8k-checklist.json",
     "056-neo-4k-checklist.json",
     "057-tiger-ott-checklist.json",
-    "058-max-tv-pro-checklist.json"
+    "058-max-tv-pro-checklist.json",
+    "059-eliaa-pro-checklist.json"
   ],
   "history": [
     {
@@ -349,6 +350,11 @@
       "file": "058-max-tv-pro-checklist.json",
       "slug": "before-choosing-max-tv-pro",
       "publishedAt": "2026-12-23"
+    },
+    {
+      "file": "059-eliaa-pro-checklist.json",
+      "slug": "eliaa-pro-availability-and-device-check",
+      "publishedAt": "2026-12-24"
     }
   ]
 }
