@@ -58,7 +58,8 @@
     "056-neo-4k-checklist.json",
     "057-tiger-ott-checklist.json",
     "058-max-tv-pro-checklist.json",
-    "059-eliaa-pro-checklist.json"
+    "059-eliaa-pro-checklist.json",
+    "060-cobra-checklist.json"
   ],
   "history": [
     {
@@ -355,6 +356,11 @@
       "file": "059-eliaa-pro-checklist.json",
       "slug": "eliaa-pro-availability-and-device-check",
       "publishedAt": "2026-12-24"
+    },
+    {
+      "file": "060-cobra-checklist.json",
+      "slug": "before-choosing-cobra-subscription",
+      "publishedAt": "2026-12-25"
     }
   ]
 }
