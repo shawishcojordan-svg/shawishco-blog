@@ -59,7 +59,8 @@
     "057-tiger-ott-checklist.json",
     "058-max-tv-pro-checklist.json",
     "059-eliaa-pro-checklist.json",
-    "060-cobra-checklist.json"
+    "060-cobra-checklist.json",
+    "061-vulture-checklist.json"
   ],
   "history": [
     {
@@ -361,6 +362,11 @@
       "file": "060-cobra-checklist.json",
       "slug": "before-choosing-cobra-subscription",
       "publishedAt": "2026-12-25"
+    },
+    {
+      "file": "061-vulture-checklist.json",
+      "slug": "before-choosing-vulture-subscription",
+      "publishedAt": "2026-12-26"
     }
   ]
 }
