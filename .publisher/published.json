@@ -60,7 +60,8 @@
     "058-max-tv-pro-checklist.json",
     "059-eliaa-pro-checklist.json",
     "060-cobra-checklist.json",
-    "061-vulture-checklist.json"
+    "061-vulture-checklist.json",
+    "062-legend-subscription-questions.json"
   ],
   "history": [
     {
@@ -367,6 +368,11 @@
       "file": "061-vulture-checklist.json",
       "slug": "before-choosing-vulture-subscription",
       "publishedAt": "2026-12-26"
+    },
+    {
+      "file": "062-legend-subscription-questions.json",
+      "slug": "legend-subscription-questions",
+      "publishedAt": "2026-12-27"
     }
   ]
 }
