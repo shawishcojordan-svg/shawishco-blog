@@ -61,7 +61,8 @@
     "059-eliaa-pro-checklist.json",
     "060-cobra-checklist.json",
     "061-vulture-checklist.json",
-    "062-legend-subscription-questions.json"
+    "062-legend-subscription-questions.json",
+    "063-lg-webos-app-availability.json"
   ],
   "history": [
     {
@@ -373,6 +374,11 @@
       "file": "062-legend-subscription-questions.json",
       "slug": "legend-subscription-questions",
       "publishedAt": "2026-12-27"
+    },
+    {
+      "file": "063-lg-webos-app-availability.json",
+      "slug": "lg-webos-app-availability",
+      "publishedAt": "2026-12-28"
     }
   ]
 }
