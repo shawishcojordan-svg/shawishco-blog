@@ -62,7 +62,8 @@
     "060-cobra-checklist.json",
     "061-vulture-checklist.json",
     "062-legend-subscription-questions.json",
-    "063-lg-webos-app-availability.json"
+    "063-lg-webos-app-availability.json",
+    "064-android-phone-streaming-data.json"
   ],
   "history": [
     {
@@ -379,6 +380,11 @@
       "file": "063-lg-webos-app-availability.json",
       "slug": "lg-webos-app-availability",
       "publishedAt": "2026-12-28"
+    },
+    {
+      "file": "064-android-phone-streaming-data.json",
+      "slug": "android-phone-streaming-data",
+      "publishedAt": "2026-12-29"
     }
   ]
 }
