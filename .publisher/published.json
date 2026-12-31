@@ -64,7 +64,8 @@
     "062-legend-subscription-questions.json",
     "063-lg-webos-app-availability.json",
     "064-android-phone-streaming-data.json",
-    "065-hdmi-input-no-picture.json"
+    "065-hdmi-input-no-picture.json",
+    "066-frame-rate-explained.json"
   ],
   "history": [
     {
@@ -391,6 +392,11 @@
       "file": "065-hdmi-input-no-picture.json",
       "slug": "hdmi-input-no-picture",
       "publishedAt": "2026-12-30"
+    },
+    {
+      "file": "066-frame-rate-explained.json",
+      "slug": "frame-rate-explained",
+      "publishedAt": "2026-12-31"
     }
   ]
 }
