@@ -65,7 +65,8 @@
     "063-lg-webos-app-availability.json",
     "064-android-phone-streaming-data.json",
     "065-hdmi-input-no-picture.json",
-    "066-frame-rate-explained.json"
+    "066-frame-rate-explained.json",
+    "067-app-permissions-review.json"
   ],
   "history": [
     {
@@ -397,6 +398,11 @@
       "file": "066-frame-rate-explained.json",
       "slug": "frame-rate-explained",
       "publishedAt": "2026-12-31"
+    },
+    {
+      "file": "067-app-permissions-review.json",
+      "slug": "app-permissions-review",
+      "publishedAt": "2027-01-01"
     }
   ]
 }
