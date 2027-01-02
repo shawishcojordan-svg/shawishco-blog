@@ -1,0 +1,23 @@
+/* Preserve the existing article typography and reading layout, using the storefront palette. */
+body.concept-14 {
+  --bg:#080a0c; --surface:#111316; --surface-2:#181b1d;
+  --text:#f1efea; --muted:#b7b5af; --line:#514537;
+  --accent:#e7bf75; --accent-2:#e7bf75; --gold:#e7bf75;
+  background:#080a0c; color:var(--text);
+}
+body.concept-14::before { background-image:none; }
+body.concept-14 .ambient { display:none; }
+body.concept-14 :is(.guide-nav,.geo-nav)::before {
+  content:""; flex:0 0 112px; min-height:39px; align-self:center;
+  background:url("https://shawishco.com/assets/SHAWISHCO_LOGO_320.webp") center / contain no-repeat;
+}
+body.concept-14 .page-hero {background:#111316;border:1px solid #514537;box-shadow:none}
+body.concept-14 .page-hero h1 {color:#f0d39c;text-shadow:none}
+body.concept-14 .eyebrow {color:#e7bf75}
+body.concept-14 :is(.steps article,.guide-list article,.guide-section) {background:#111316;border-color:#514537;box-shadow:none}
+body.concept-14 :is(.steps article>span,.guide-section th) {color:#f0d39c;background:#25231f}
+body.concept-14 :is(.steps article p,.guide-list p,.page-hero p:last-child,.article-date) {color:#b7b5af}
+body.concept-14 :is(main a,.guide-nav a,.geo-nav a,.geo-footer a) {color:#e7bf75;text-decoration:none}
+body.concept-14 :is(main a,.guide-nav a,.geo-nav a,.geo-footer a):is(:hover,:focus-visible) {color:#f6dba5;text-decoration:underline}
+body.concept-14 .guide-section :is(td,th) {border-color:#514537}
+body.concept-14 .note {border-color:#a58a58;background:#d8b47612;color:#e8d6b0}

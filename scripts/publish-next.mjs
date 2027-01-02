@@ -54,7 +54,8 @@ const renderArticle = (draft, date) => {
 <link rel="icon" href="https://shawishco.com/favicon.ico"><link rel="stylesheet" href="https://shawishco.com/assets/theme.css?v=20261016-1822">
 <link rel="stylesheet" href="https://shawishco.com/assets/seo-0978015b10f9.css?v=20261026-global-r1">
 <style>.guide-nav{max-width:1220px;margin:18px auto;padding:0 28px;display:flex;gap:16px;flex-wrap:wrap}.guide-nav a{color:inherit;text-underline-offset:5px}.article-date{color:var(--muted);margin-top:14px}@media(max-width:700px){.guide-nav{padding-left:20px;padding-right:20px}}</style>
-<script type="application/ld+json">${jsonForHtml(schema)}</script></head><body class="concept-14">
+<script type="application/ld+json">${jsonForHtml(schema)}</script><link rel="stylesheet" href="/shawishco-reading-20270102.css">
+</head><body class="concept-14">
 <nav class="guide-nav" aria-label="التنقل"><a href="https://shawishco.com/">الرئيسية</a><a href="https://shawishco.com/services/">الاشتراكات</a><a href="https://blog.shawishco.com/guides/">كل الأدلة</a><a href="https://shawishco.com/compare-subscriptions/">المقارنة</a><a href="https://shawishco.com/contact/">تواصل معنا</a></nav>
 <main id="main"><section class="page-hero"><p class="eyebrow">${escapeHtml(draft.eyebrow)}</p>
 <h1>${escapeHtml(draft.title)}</h1><p>${escapeHtml(draft.intro)}</p><p class="article-date">نُشر بتاريخ ${date}</p></section>
